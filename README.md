@@ -1,22 +1,30 @@
-# Hola, soy Álvaro Liger 👋
+# Álvaro Liger — Ciberseguridad 🛡️
 
-Desarrollador full-stack. Construyo aplicaciones web de principio a fin: backend en **Laravel / PHP**, frontend en **React / Livewire**, y despliegue en servidor propio (Nginx, MySQL, despliegue continuo por webhook).
+**Analista de ciberseguridad** con perfil generalista (ofensiva + defensiva) y una base sólida en desarrollo full-stack. Me muevo entre el **pentesting** y la **respuesta a incidentes / análisis forense**, y entiendo a fondo el código que audito porque también lo construyo.
 
-## 🚀 Proyectos destacados
+🎓 **Máster en Ciberseguridad** — EUSA / Cámara de Comercio &nbsp;·&nbsp; 📍 Sevilla, España &nbsp;·&nbsp; 🔎 **Abierto a oportunidades en ciberseguridad**
 
-- **[Pagepolis](https://github.com/alvaroliger/pagepolis)** — SaaS para crear páginas web profesionales con IA. Laravel + Inertia + React, suscripciones con Stripe, control de costes de IA y analítica. → **[pagepolis.com](https://pagepolis.com)**
-- **[CaseAnalyzer](https://github.com/alvaroliger/CaseAnalyzer)** — Herramienta de análisis forense digital (DFIR): examina imágenes de disco, extrae artefactos e investiga incidentes de ciberseguridad. Python + FastAPI.
-- **[ServiciosYMensajes](https://github.com/alvaroliger/ServiciosYMensajes)** — Plataforma de viajes organizados: marketplace de servicios con mensajería entre usuarios. Laravel + Livewire.
+## 🔐 Áreas
 
-## 🌐 En producción
+- **Seguridad ofensiva** — pentesting, reconocimiento, auditoría de aplicaciones web, explotación.
+- **Seguridad defensiva** — análisis forense digital (DFIR), respuesta a incidentes, hardening y detección.
+- **Desarrollo seguro** — reviso y construyo aplicaciones aplicando seguridad por diseño.
 
-Proyectos profesionales cuyo código es privado, pero que puedes ver funcionando en vivo:
+## 🛠️ Proyectos
 
-- **Carlos Liger & Emilio Morales** — web profesional para los compositores, con panel de administración a medida (Laravel + Filament) desplegado en VPS. → **[carlosligeryemiliomorales.es](https://carlosligeryemiliomorales.es)**
+### 🛡️ Ciberseguridad
+- **[CaseAnalyzer](https://github.com/alvaroliger/CaseAnalyzer)** — Herramienta de **análisis forense digital (DFIR)**: examina imágenes de disco, extrae artefactos e investiga incidentes de ciberseguridad. Python + FastAPI.
 
-## 🛠️ Stack
+### 💻 Desarrollo *(entiendo el código que audito porque también lo construyo)*
+- **[Pagepolis](https://github.com/alvaroliger/pagepolis)** — SaaS para crear páginas web con IA: Laravel + React + suscripciones con Stripe. → [pagepolis.com](https://pagepolis.com)
+- **[ServiciosYMensajes](https://github.com/alvaroliger/ServiciosYMensajes)** — Plataforma web con marketplace de servicios y mensajería. Laravel + Livewire.
+- **En producción:** web profesional para los compositores *Carlos Liger & Emilio Morales* (Laravel + Filament en VPS, código privado) → [carlosligeryemiliomorales.es](https://carlosligeryemiliomorales.es)
 
-`PHP` · `Laravel` · `React` · `Inertia` · `Livewire` · `TailwindCSS` · `Python` · `FastAPI` · `MySQL` · `Nginx`
+## 🧰 Tecnologías y herramientas
+
+**Seguridad:** `Linux` · `Nmap` · `Wireshark` · `Burp Suite` · `Metasploit` · análisis forense
+**Lenguajes:** `Python` · `Bash` · `PHP` · `JavaScript` · `SQL`
+**Desarrollo:** `Laravel` · `React` · `FastAPI`
 
 ## 📫 Contacto
 
